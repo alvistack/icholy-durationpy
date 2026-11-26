@@ -7,8 +7,7 @@ name = "durationpy"
 version = "0.12"
 description = "Module for converting between datetime.timedelta and Go's Duration strings."
 readme = "README.md"
-license = "MIT"
-license-files = ["LICENSE"]
+license = { text = "MIT" }
 authors = [{ name = "Ilia Choly", email = "ilia.choly@gmail.com" }]
 requires-python = ">=3.10"
 
